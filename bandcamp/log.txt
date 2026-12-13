@@ -342,10 +342,10 @@
 [rss_aggregator.py:divinelink]: Exited successfully
 [following_parser:gerardpapasimakopoulos]: Found 383 links...
 [following_parser:gerardpapasimakopoulos]: Removed 1 artists that gerardpapasimakopoulos no longer follows
-[following_parser:gerardpapasimakopoulos]: Found 1 new following items
+[following_parser:gerardpapasimakopoulos]: Found 0 new following items
 [following_parser:gerardpapasimakopoulos]: Exited successfully
 [collection_parser:gerardpapasimakopoulos]: Found 542 links...
-[collection_parser:gerardpapasimakopoulos]: Found 1 new collection items
+[collection_parser:gerardpapasimakopoulos]: Found 0 new collection items
 [collection_parser:gerardpapasimakopoulos]: Exited successfully
 [wishlist_parser:gerardpapasimakopoulos]: Found 56 links...
 [wishlist_parser:gerardpapasimakopoulos]: Found 0 new wishlist items
@@ -1877,14 +1877,11 @@
 [release_parser:gerardpapasimakopoulos]: Found 16 links...
 [release_parser:gerardpapasimakopoulos]: Found 0 new release items
 [release_parser:gerardpapasimakopoulos]: Exited successfully
-[release_parser:gerardpapasimakopoulos]: Pinging bandcamp release feed for user gerardpapasimakopoulos [NEW: https://innerear-mechanimal.bandcamp.com/music]
+[release_parser:gerardpapasimakopoulos]: Pinging bandcamp release feed for user gerardpapasimakopoulos [https://innerear-mechanimal.bandcamp.com/music]
 [release_parser:gerardpapasimakopoulos]: Found 11 links...
-[release_parser:gerardpapasimakopoulos]: Found 11 new release items
+[release_parser:gerardpapasimakopoulos]: Found 0 new release items
 [release_parser:gerardpapasimakopoulos]: Exited successfully
-[rss_aggregator.py:gerardpapasimakopoulos]: Found 1 new items for collection
-[rss_aggregator.py:unknown user...]: Created item: <b>gerardpapasimakopoulos</b> added to collection: 15
-[rss_aggregator.py:gerardpapasimakopoulos]: Found 1 new items for following
-[rss_aggregator.py:unknown user...]: Created item: New follow: innerear-mechanimal (from <b>gerardpapasimakopoulos</b>)
-[rss_aggregator.py:gerardpapasimakopoulos]: updating items.rss with 2 updates for this user
-[user_orchestrator.py]: Updating bandcamp.rss at 2026-12-12 19:37:07.713766
+[rss_aggregator.py:gerardpapasimakopoulos]: No updates detected for this user
+[rss_aggregator.py:gerardpapasimakopoulos]: Exited successfully
+[user_orchestrator.py]: No updates found for bandcamp.rss
 [user_orchestrator.py]: Exited successfully
