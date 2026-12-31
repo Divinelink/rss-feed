@@ -4,13 +4,20 @@
 <title>Bandcamp Updates</title>
 <link>https://bandcamp.com</link>
 <description>Essentially sends what you would normally get from bandcamp in an email, but as an RSS feed, aggregated daily for multiple users.</description>
-<lastBuildDate>2026-12-30 11:52:36.579306</lastBuildDate>
+<lastBuildDate>2026-12-31 12:14:53.409215</lastBuildDate>
 <item>
-<title>New release: G E L</title>
-<link>https://serensarac.bandcamp.com/album/g-e-l</link>
-<guid>release-20261230115236-gerardpapasimakopoulos-8935939524947574477</guid>
-<description><a href="https://serensarac.bandcamp.com/album/g-e-l">https://serensarac.bandcamp.com/album/g-e-l</a></description>
-<pubDate>Wed, 30 Dec 2026 11:52:36 -0000</pubDate>
+<title>New release: Wolf</title>
+<link>https://ticitaci.bandcamp.com/track/wolf</link>
+<guid>release-20261231121453-gerardpapasimakopoulos--2717011557033486713</guid>
+<description><a href="https://ticitaci.bandcamp.com/track/wolf">https://ticitaci.bandcamp.com/track/wolf</a></description>
+<pubDate>Thu, 31 Dec 2026 12:14:53 -0000</pubDate>
+</item>
+<item>
+<title>New release: Half Life Souvenir Ep3</title>
+<link>https://halflifesouvenir.bandcamp.com/album/half-life-souvenir-ep3</link>
+<guid>release-20261231121453-gerardpapasimakopoulos--1842036574410412127</guid>
+<description><a href="https://halflifesouvenir.bandcamp.com/album/half-life-souvenir-ep3">https://halflifesouvenir.bandcamp.com/album/half-life-souvenir-ep3</a></description>
+<pubDate>Thu, 31 Dec 2026 12:14:53 -0000</pubDate>
 </item>
 
 </channel>
